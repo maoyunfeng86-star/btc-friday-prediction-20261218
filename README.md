@@ -1,0 +1,1 @@
+# btc-friday-prediction-20261218
